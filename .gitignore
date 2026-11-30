@@ -1,33 +1,47 @@
-# ==========================================
-# STM32 Keil MDK-ARM 工业级工程忽略规则
-# ==========================================
-
-# 1. Keil 编译产生的临时二进制与中间文件
+# Keil MDK-ARM build artifacts & local IDE state
 *.o
 *.d
 *.crf
 *.axf
+*.hex
+*.bin
+*.elf
 *.htm
-*.lnp
-*.sct
 *.dep
-*.build_log.htm
+*.lnp
+*.lst
 *.map
 *.iex
-
-# 2. Keil 用户界面与窗口布局记忆文件（因人而异，无需上传）
+*.tra
+*.fed
+*.sct
+*.scvd
 *.uvguix.*
-*.uvoptx
+*.bak
+*.log
+firmware/MDK-ARM/new_Env_Monitor/
+firmware/MDK-ARM/out.txt
 
-# 3. 编译输出目录（整个文件夹忽略）
-MDK-ARM/Listings/
-MDK-ARM/Objects/
-MDK-ARM/DebugConfig/
+# Proteus & EDA manufacturing/source files (kept private locally)
+*.workspace
+*.pdsbak
+*.epro
+*.eprj
+*Gerber*.zip
+*PickAndPlace*.csv
+*CPL*.csv
+pcb-project.json
+Project Backups/
 
-# 4. 操作系统临时文件
+# Python & OS caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
 .DS_Store
 Thumbs.db
-desktop.ini
-__pycache__/
-*.pyc
-Core/Src/main_backup.c
+.vscode/
+.idea/
+
+# Private notes & interview prep
+面试QA/
